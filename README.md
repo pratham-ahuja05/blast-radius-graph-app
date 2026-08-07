@@ -298,7 +298,7 @@ All Cypher is **parameterized** and executed via `session.run(query, params)`.
 | | |
 | --- | --- |
 | Outage simulator | SPOF dashboard |
-| ![Outage simulator](docs/images/simulator.png) | ![SPOF dashboard](docs/images/spof.png) |
+| ![Outage simulator](docs/images/Screenshot 2026-08-08 011823.png) | ![SPOF dashboard](docs/images/spof.png) |
 | Blast-radius graph | Page-list side panel |
 | ![Blast-radius graph](docs/images/graph.png) | ![Dashboard](docs/images/dashboard.png) |
 
