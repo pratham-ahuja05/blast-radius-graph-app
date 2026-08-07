@@ -180,12 +180,14 @@ npm run dev
 
 Frontend features:
 
-- **Outage Simulator** with service picker and blast-radius simulation
-- **Force-directed dependency visualization** (react-force-graph)
-- Blast highlighting by hop distance
-- **Who do I page?** side panel with impacted services and teams/on-call people
-- **Single Points of Failure dashboard**
-- Loading, empty, and error states with graceful API outage messaging
+- **Dashboard layout** with simulator and SPOF tabs, responsive panels, and a clearer header
+- **Outage Simulator** with simulation status, KPIs, a bounded force-directed graph, and impact insights
+- Blast highlighting by hop distance plus a graph legend and fit/reset controls
+- **Who do I page?** panel with hop-grouped services, teams, and on-call people
+- **Single Points of Failure dashboard** with sorting, filtering, and simulator handoff actions
+- Loading, empty, and error states with clearer next-step guidance
+
+The frontend is split into small React components under `src/components/` for layout, simulator, common KPI cards, and SPOF table interactions.
 
 ---
 
