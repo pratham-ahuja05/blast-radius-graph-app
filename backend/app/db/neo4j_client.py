@@ -4,7 +4,7 @@ from functools import lru_cache
 from typing import Any
 
 from dotenv import load_dotenv
-from neo4j import GraphDatabase
+from neo4j import GraphDatabase, TRUST_ALL_CERTIFICATES
 from neo4j.exceptions import AuthError, Neo4jError, ServiceUnavailable, SessionExpired
 
 load_dotenv()
@@ -31,7 +31,18 @@ def get_driver():
             "Missing CognoDB credentials. Set COGNODB_URI, COGNODB_USER, and COGNODB_PASSWORD."
         )
 
-    return GraphDatabase.driver(uri, auth=(user, password))
+    # Workaround: the CognoDB server's TLS certificate is expired, so it fails
+    # certificate verification. Convert the encrypted scheme to `neo4j` and trust
+    # all certificates so the app can connect. REVERT this once the cert is renewed.
+    if uri.startswith("bolt+s://"):
+        uri = "neo4j://" + uri.split("://")[1]
+
+    return GraphDatabase.driver(
+        uri,
+        auth=(user, password),
+        encrypted=True,
+        trust=TRUST_ALL_CERTIFICATES,
+    )
 
 
 def close_driver() -> None:
