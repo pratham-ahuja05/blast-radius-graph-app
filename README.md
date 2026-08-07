@@ -295,12 +295,14 @@ All Cypher is **parameterized** and executed via `session.run(query, params)`.
 
 ## 🖼 Screenshots
 
-| | |
-| --- | --- |
-| Outage simulator | SPOF dashboard |
-| ![Outage simulator](docs/images/dashboard.png) | ![SPOF dashboard](docs/images/spof.png) | 
-| Blast-radius graph | 
-| ![Blast-radius graph](docs/images/graph.png) | 
+### Graph Visualization
+![Graph Visualization](docs/images/graph.png)
+
+### SPOF Dashboard
+![SPOF Dashboard](docs/images/spof.png)
+
+### Dashboard Overview
+![Dashboard](docs/images/dashboard.png)
 
 ---
 
