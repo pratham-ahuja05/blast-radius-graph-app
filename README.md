@@ -302,8 +302,6 @@ All Cypher is **parameterized** and executed via `session.run(query, params)`.
 | Blast-radius graph | Page-list side panel |
 | ![Blast-radius graph](docs/images/graph.png) | ![Dashboard](docs/images/dashboard.png) |
 
-> Placeholders — add real screenshots under `docs/images/` to replace them.
-
 ---
 
 ## 🧭 Architecture Decisions
