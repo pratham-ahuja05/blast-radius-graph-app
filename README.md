@@ -408,4 +408,4 @@ This project is licensed under the terms found in the repository's `LICENSE` fil
 
 ---
 
-> **Note:** Screenshots, a license file, and `.env.example` templates referenced above are placeholders to be filled in as the project matures.
+
