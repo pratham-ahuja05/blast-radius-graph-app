@@ -1,7 +1,9 @@
 import { useEffect, useMemo, useState } from 'react'
 import { ForceGraph2D } from 'react-force-graph'
 
-const API_BASE = import.meta.env.VITE_API_BASE_URL || 'http://localhost:8000'
+// Use a relative API base by default so dev server proxy handles requests.
+// Set `VITE_API_BASE_URL` to an absolute URL for other deployments if needed.
+const API_BASE = import.meta.env.VITE_API_BASE_URL ?? ''
 const HOP_COLORS = ['#22c55e', '#facc15', '#fb923c', '#f97316', '#ef4444', '#b91c1c']
 
 async function fetchAPI(path) {
